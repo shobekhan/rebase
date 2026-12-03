@@ -53,7 +53,7 @@ Generate a Markdown report.
 	- Ask the same model twice, phrase diffrently
 	- Hold up against own experience
 
-6. Judgement unter Ambiguity
+6. Judgement under Ambiguity
 
 	- When there is no right answer?
 		- Should we Ship code now or should we wait?
